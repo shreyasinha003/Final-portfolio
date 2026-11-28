@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shreya Sinha | CS Undergrad & Debater • Newton School of Technology</title>
-  <meta name="description" content="Portfolio of Shreya Sinha — First-Year Computer Science undergraduate at Newton School of Technology (Class of 2030). Exploring algorithms, open-source hackathons, and parliamentary debate.">
-  <meta name="keywords" content="Shreya Sinha, Newton School of Technology, NST Pune, Computer Science Class of 2030, Python, Debating, NTPC, AIESEC, Portfolio">
+  <title>Shreya Sinha | S&amp;AI Portfolio • Newton School of Technology</title>
+  <meta name="description" content="Portfolio of Shreya Sinha — First-Year Computer Science undergraduate at Newton School of Technology (Class of 2030). Machine learning workflows, deterministic data pipelines, S&AI open-source contributions, and parliamentary debate.">
+  <meta name="keywords" content="Shreya Sinha, Newton School of Technology, NST Pune, Computer Science Class of 2030, Python, Machine Learning, S&AI, ML-CaPsule, LLM, Perplexity Explorer, Debating, NTPC, AIESEC, Portfolio">
   <meta name="author" content="Shreya Sinha">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Shreya Sinha | The Logic Garden & The Rhetoric Stage">
+  <meta property="og:title" content="Shreya Sinha | S&amp;AI Portfolio &amp; Technical Work">
   <meta property="og:description" content="Engineering with logic. Articulating with intent. First-year CS at Newton School of Technology (Class of 2030).">
 
   <!-- Google Fonts: Plus Jakarta Sans, Fraunces, Caveat, JetBrains Mono -->
@@ -200,51 +200,63 @@
     }
   </style>
 </head>
-<body class="bg-midnightTwilight text-warmIvory font-sans antialiased selection:bg-wisteriaGlow/30 selection:text-white relative min-h-screen pb-36">
+<body class="bg-midnightTwilight text-warmIvory font-sans antialiased selection:bg-wisteriaGlow/30 selection:text-white relative min-h-screen pb-44">
 
   <!-- ==================== AMBIENT PASTEL AURA GLOWS ==================== -->
   <div class="fixed inset-0 overflow-hidden pointer-events-none -z-30">
     <div id="realmGlow1" class="magical-aura realm-aura-1 -top-32 right-[-5%] w-[640px] h-[640px]"></div>
     <div id="realmGlow2" class="magical-aura realm-aura-2 bottom-[-8%] left-[-10%] w-[580px] h-[580px]"></div>
-    <div class="magical-aura top-[45%] right-[10%] w-[480px] h-[480px] bg-butterPeach opacity-10"></div>
-    <div class="magical-aura top-[20%] left-[10%] w-[500px] h-[500px] bg-celestialRose opacity-10"></div>
+    <div class="magical-aura top-[35%] right-[5%] w-[500px] h-[500px] bg-butterPeach opacity-10"></div>
+    <div class="magical-aura top-[65%] left-[8%] w-[520px] h-[520px] bg-celestialRose opacity-10"></div>
     <div class="absolute inset-0 bg-stardust opacity-60"></div>
   </div>
 
   <!-- ==================== 1. FLOATING GLASS ISLAND NAVBAR ==================== -->
-  <div class="sticky top-4 z-40 max-w-5xl mx-auto px-4 sm:px-6">
-    <header class="bg-cardSurface backdrop-blur-xl rounded-full px-4 py-2 sm:px-5 sm:py-2.5 shadow-2xl flex items-center justify-between border border-borderHairline gap-2 transition-all">
+  <div class="sticky top-4 z-40 max-w-6xl mx-auto px-4 sm:px-8">
+    <header class="bg-cardSurface backdrop-blur-xl rounded-full px-3.5 py-2 sm:px-5 sm:py-2.5 shadow-2xl flex items-center justify-between border border-borderHairline gap-2 transition-all">
       
       <!-- Monogram & Identity -->
-      <a href="#hero" class="flex items-center gap-2.5 group flex-shrink-0">
+      <a href="#hero" class="flex items-center gap-2.5 group flex-shrink-0" title="Back to Hero">
         <div class="w-8 h-8 rounded-full bg-gradient-to-br from-wisteriaGlow/20 via-white/5 to-butterPeach/20 border border-white/10 flex items-center justify-center font-mono font-bold text-xs text-warmIvory group-hover:scale-105 group-hover:border-wisteriaGlow transition-all">
           SS
         </div>
-        <span class="font-serif italic font-semibold text-sm sm:text-base tracking-tight text-warmIvory hidden sm:inline">Shreya Sinha</span>
+        <span class="font-serif italic font-semibold text-sm sm:text-base tracking-tight text-warmIvory hidden xl:inline">Shreya Sinha</span>
       </a>
 
+      <!-- Quick Jump Nav Links (Desktop & Tablet) -->
+      <nav class="hidden md:flex items-center gap-1 lg:gap-1.5 text-xs font-mono text-slateMuted" aria-label="Section Quick Jump">
+        <a href="#hero" class="px-2.5 py-1 rounded-full hover:text-warmIvory hover:bg-white/5 transition-colors">About</a>
+        <a href="#skills" class="px-2.5 py-1 rounded-full hover:text-warmIvory hover:bg-white/5 transition-colors">Skills</a>
+        <a href="#contributions" class="px-2.5 py-1 rounded-full text-seafoamMint hover:bg-seafoamMint/10 transition-colors font-medium flex items-center gap-1">
+          <span>S&amp;AI PRs</span>
+          <span class="px-1.5 py-0.2 rounded-full text-[10px] bg-seafoamMint/20 text-seafoamMint border border-seafoamMint/30">10</span>
+        </a>
+        <a href="#projects" class="px-2.5 py-1 rounded-full hover:text-warmIvory hover:bg-white/5 transition-colors">Projects</a>
+        <a href="#education" class="px-2.5 py-1 rounded-full hover:text-warmIvory hover:bg-white/5 transition-colors">Education</a>
+      </nav>
+
       <!-- Serendipity Pill (Auto fades every 8s, tap for instant cycle & confetti) -->
-      <button onclick="cycleSerendipityQuote(true)" class="group flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 text-xs font-mono text-slateMuted hover:text-warmIvory transition-all max-w-[210px] sm:max-w-xs truncate cursor-pointer shadow-sm" title="Click to rotate quote & spray confetti ✨">
+      <button onclick="cycleSerendipityQuote(true)" class="group flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 text-xs font-mono text-slateMuted hover:text-warmIvory transition-all max-w-[170px] sm:max-w-[210px] truncate cursor-pointer shadow-sm" title="Click to rotate quote & spray confetti ✨">
         <span class="text-wisteriaGlow group-hover:rotate-12 transition-transform text-xs">✨</span>
         <span id="serendipityText" class="truncate font-hand text-sm sm:text-base text-wisteriaLilac transition-opacity duration-300">"if its meant to be it will be"</span>
       </button>
 
       <!-- Right Action Hub: Lo-Fi Music Box & Say Hi Confetti -->
-      <div class="flex items-center gap-2 flex-shrink-0">
+      <div class="flex items-center gap-1.5 sm:gap-2 flex-shrink-0">
         
         <!-- Ambient Lo-Fi / Soft Melody Player -->
-        <button id="lofiPlayerBtn" onclick="toggleSoftMelody()" class="px-2.5 py-1 sm:px-3 sm:py-1 rounded-full text-xs font-mono text-slateMuted hover:text-warmIvory bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 transition-all flex items-center gap-2 group active:scale-95" title="Toggle Calming Ambient Lo-Fi Drone">
+        <button id="lofiPlayerBtn" onclick="toggleSoftMelody()" class="px-2.5 py-1 sm:px-3 sm:py-1 rounded-full text-xs font-mono text-slateMuted hover:text-warmIvory bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 transition-all flex items-center gap-1.5 group active:scale-95" title="Toggle Calming Ambient Lo-Fi Drone">
           <div id="soundwaveGraphic" class="flex items-end gap-0.5 h-3.5 soundwave-paused">
             <span class="w-0.5 rounded-full bg-seafoamMint soundwave-bar"></span>
             <span class="w-0.5 rounded-full bg-wisteriaGlow soundwave-bar"></span>
             <span class="w-0.5 rounded-full bg-butterPeach soundwave-bar"></span>
             <span class="w-0.5 rounded-full bg-celestialRose soundwave-bar"></span>
           </div>
-          <span id="soundwaveLabel" class="hidden md:inline text-[11px]">♫ Soft Melody</span>
+          <span id="soundwaveLabel" class="hidden sm:inline text-[11px]">♫ Soft Melody</span>
         </button>
 
         <!-- "Say Hi ✨" Confetti Button -->
-        <button onclick="triggerConfetti(this)" class="px-3.5 py-1 rounded-full text-xs font-medium text-warmIvory bg-gradient-to-r from-wisteriaGlow/25 via-celestialRose/20 to-butterPeach/20 hover:from-wisteriaGlow/40 hover:to-celestialRose/40 border border-wisteriaGlow/40 hover:border-wisteriaGlow transition-all flex items-center gap-1 active:scale-95 shadow-sm" title="Click for a burst of pastel confetti!">
+        <button onclick="triggerConfetti(this)" class="px-3 sm:px-3.5 py-1 rounded-full text-xs font-medium text-warmIvory bg-gradient-to-r from-wisteriaGlow/25 via-celestialRose/20 to-butterPeach/20 hover:from-wisteriaGlow/40 hover:to-celestialRose/40 border border-wisteriaGlow/40 hover:border-wisteriaGlow transition-all flex items-center gap-1 active:scale-95 shadow-sm" title="Click for a burst of pastel confetti!">
           <span>Say Hi</span>
           <span class="text-xs">✨</span>
         </button>
@@ -252,13 +264,22 @@
       </div>
 
     </header>
+
+    <!-- Mobile Quick Navigation Strip (visible only on small screens) -->
+    <div class="flex md:hidden items-center justify-center gap-2 overflow-x-auto py-1.5 px-2 mt-1 text-[11px] font-mono text-slateMuted">
+      <a href="#hero" class="px-2 py-0.5 rounded-full bg-white/[0.04] border border-white/5 hover:text-warmIvory">About</a>
+      <a href="#skills" class="px-2 py-0.5 rounded-full bg-white/[0.04] border border-white/5 hover:text-warmIvory">Skills</a>
+      <a href="#contributions" class="px-2 py-0.5 rounded-full bg-seafoamMint/10 border border-seafoamMint/30 text-seafoamMint">S&amp;AI PRs (10)</a>
+      <a href="#projects" class="px-2 py-0.5 rounded-full bg-white/[0.04] border border-white/5 hover:text-warmIvory">Projects</a>
+      <a href="#education" class="px-2 py-0.5 rounded-full bg-white/[0.04] border border-white/5 hover:text-warmIvory">Education</a>
+    </div>
   </div>
 
   <!-- ==================== MAIN STORYBOOK CONTAINER (GENEROUS SPACING) ==================== -->
-  <main class="max-w-5xl mx-auto px-6 pt-16 sm:pt-24 space-y-24 sm:space-y-32">
+  <main class="max-w-6xl mx-auto px-6 sm:px-10 pt-12 sm:pt-20 space-y-32 sm:space-y-40">
 
-    <!-- ==================== 2. HERO SECTION ==================== -->
-    <section id="hero" class="space-y-8 pt-4">
+    <!-- ==================== SECTION 1: ABOUT ME (HERO SECTION) ==================== -->
+    <section id="hero" class="space-y-8 pt-2 scroll-mt-28">
       
       <div class="flex flex-col-reverse sm:flex-row items-start sm:items-center justify-between gap-8">
         
@@ -277,9 +298,9 @@
             Articulating with <span class="italic text-wisteriaGlow">intent.</span>
           </h1>
 
-          <!-- Subtitle -->
+          <!-- Exact 4-Sentence Summary Required by S&AI Guidelines -->
           <p class="text-base sm:text-lg text-slateMuted leading-relaxed">
-            First-year computer science undergrad at <strong class="text-warmIvory font-semibold">Newton School of Technology</strong>. Navigating algorithms, participating in open-source hackathons, and exploring global youth impact through competitive parliamentary debating and AIESEC.
+            Hi, I'm Shreya — a first-year B.Tech Computer Science student at Newton School of Technology, Pune (Class of 2030), turning raw data and ideas into interactive web apps and tested ML pipelines. From shipping 10 open-source data validation pull requests to building browser-based LLM visualizers that run with zero backend, I love making complex systems intuitive and reliable. Outside the terminal, I bring sharp analytical storytelling from winning national NTPC debate tournaments and leading youth initiatives with AIESEC. I'm currently looking for summer software engineering and AI/ML internships where I can build user-facing AI tools and ship clean, high-impact code.
           </p>
 
           <!-- Whimsical Handwritten Micro-Note -->
@@ -291,9 +312,14 @@
           <!-- Primary Quick Action Pills -->
           <div class="flex flex-wrap items-center gap-3 pt-2">
             
-            <a href="#lab" class="px-5 py-2.5 rounded-full font-semibold text-xs text-midnightTwilight bg-warmIvory hover:bg-white shadow-md shadow-white/10 hover:-translate-y-0.5 transition-all flex items-center gap-1.5">
-              <span>Explore Code Lab</span>
+            <a href="#contributions" class="px-5 py-2.5 rounded-full font-semibold text-xs text-midnightTwilight bg-seafoamMint hover:bg-emerald-300 shadow-md shadow-seafoamMint/10 hover:-translate-y-0.5 transition-all flex items-center gap-1.5">
+              <span>View 10 S&amp;AI PRs</span>
               <span>↓</span>
+            </a>
+
+            <a href="#projects" class="px-4 py-2.5 rounded-full font-mono text-xs text-warmIvory bg-cardSurface border border-borderHairline hover:border-wisteriaGlow/50 hover:-translate-y-0.5 transition-all flex items-center gap-1.5">
+              <span>Featured Projects</span>
+              <span>→</span>
             </a>
 
             <a href="https://github.com/shreyasinha003" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-full font-mono text-xs text-warmIvory bg-cardSurface border border-borderHairline hover:border-wisteriaGlow/50 hover:-translate-y-0.5 transition-all flex items-center gap-2 group">
@@ -345,8 +371,8 @@
 
     </section>
 
-    <!-- ==================== 3. THE "TWO REALMS" SWITCHER (LOGIC GARDEN ↔ RHETORIC STAGE) ==================== -->
-    <section class="flex flex-col items-center justify-center gap-3 pt-4">
+    <!-- ==================== THE "TWO REALMS" SWITCHER (LOGIC GARDEN ↔ RHETORIC STAGE) ==================== -->
+    <section class="flex flex-col items-center justify-center gap-3 pt-2">
       <div class="inline-flex items-center p-1 rounded-full bg-cardSurface backdrop-blur-xl border border-borderHairline text-xs font-mono shadow-md">
         <button id="realmBtnLogic" onclick="switchRealm('logic')" class="px-4 py-2 rounded-full transition-all flex items-center gap-2 text-warmIvory bg-white/10 shadow-sm border border-white/10">
           <span>The Logic Garden</span>
@@ -360,7 +386,7 @@
       <span class="text-xs font-mono text-slateMuted">Switch realms to cross-fade showcase focus &amp; backdrop glow</span>
     </section>
 
-    <!-- ==================== 4. REALM-REACTIVE SPOTLIGHT CARD (BORDER BEAM) ==================== -->
+    <!-- ==================== REALM-REACTIVE SPOTLIGHT CARD (BORDER BEAM) ==================== -->
     <section class="border-beam-magical" id="realmSpotlightWrapper" style="--beam-glow-color: rgba(167, 243, 208, 0.45);">
       <div class="bg-cardSurface backdrop-blur-xl rounded-[23px] p-7 sm:p-9 space-y-4">
         
@@ -377,196 +403,996 @@
         <!-- Dynamic Realm Content Cross-Fader -->
         <div id="realmSpotlightContent" class="space-y-3 transition-opacity duration-300">
           <h2 id="realmSpotlightTitle" class="text-2xl sm:text-3xl font-serif italic text-warmIvory tracking-tight">
-            Hacktober Hack Day 2026 &amp; Algorithmic Foundations
+            S&amp;AI Open-Source Contributions &amp; Algorithmic Foundations
           </h2>
           <p id="realmSpotlightDesc" class="text-sm sm:text-base text-slateMuted leading-relaxed max-w-3xl">
-            Collaborative open-source sprint project built during Hacktober Hack Day 2026. Emphasizing clean frontend component architecture, branch management, collaborative pull request reviews, and procedural Python logic flow.
+            Authored 10 verified pull requests across data validation, pipeline encapsulation, and model testing in S-AI-Projects/ML-CaPsule. Building deterministic workflows in Python 3, Scikit-Learn pipelines, synthetic fixtures with Pytest, and in-browser LLM inference tools.
           </p>
           
           <div id="realmSpotlightChips" class="flex flex-wrap gap-2 pt-2 font-mono text-xs">
             <span class="px-2.5 py-1 rounded-md bg-white/5 text-seafoamMint border border-borderHairline">Python 3</span>
-            <span class="px-2.5 py-1 rounded-md bg-white/5 text-slateMuted border border-borderHairline">Git Branching</span>
-            <span class="px-2.5 py-1 rounded-md bg-white/5 text-butterPeach border border-borderHairline">Hacktober '26</span>
-            <span class="px-2.5 py-1 rounded-md bg-white/5 text-slateMuted border border-borderHairline">Algorithmic Logic</span>
+            <span class="px-2.5 py-1 rounded-md bg-white/5 text-slateMuted border border-borderHairline">10 Verified PRs</span>
+            <span class="px-2.5 py-1 rounded-md bg-white/5 text-butterPeach border border-borderHairline">ML-CaPsule</span>
+            <span class="px-2.5 py-1 rounded-md bg-white/5 text-wisteriaLilac border border-borderHairline">Transformers.js</span>
           </div>
         </div>
 
       </div>
     </section>
 
-    <!-- ==================== 5. INTERACTIVE PYTHON PROBLEM-SOLVING LAB (LIVE PRIME GENERATOR) ==================== -->
-    <section id="lab" class="border-beam-magical scroll-mt-24" style="--beam-glow-color: rgba(233, 213, 255, 0.45);">
-      <div class="bg-cardSurface backdrop-blur-xl rounded-[23px] p-6 sm:p-8 space-y-5">
+    <!-- ==================== SECTION 2: TECHNICAL SKILLS ==================== -->
+    <section id="skills" class="border-beam-magical scroll-mt-28" style="--beam-glow-color: rgba(167, 243, 208, 0.35);">
+      <div class="bg-cardSurface backdrop-blur-xl rounded-[23px] p-7 sm:p-9 space-y-5 shadow-xl">
         
-        <!-- Lab Header -->
-        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-borderHairline pb-4">
-          <div class="space-y-1">
-            <div class="flex items-center gap-2">
-              <span class="w-2.5 h-2.5 rounded-full bg-seafoamMint inline-block animate-ping"></span>
-              <span class="text-xs font-mono uppercase tracking-widest text-wisteriaGlow">Live Python Execution Lab</span>
-            </div>
-            <h3 class="text-lg font-serif italic text-warmIvory">Prime Number Generator (Sieve / Sqrt Method)</h3>
-          </div>
-
-          <!-- Controls: Custom input for N & Run Button -->
-          <div class="flex items-center gap-2.5 font-mono text-xs">
-            <label for="primeInputN" class="text-slateMuted">n =</label>
-            <input type="number" id="primeInputN" value="30" min="2" max="150" class="w-16 px-2.5 py-1 rounded-lg bg-midnightTwilight border border-white/10 text-warmIvory focus:border-wisteriaGlow outline-none text-center">
-            
-            <button onclick="runPrimeGenerator()" class="px-3.5 py-1.5 rounded-lg text-xs font-semibold text-midnightTwilight bg-seafoamMint hover:bg-mintPastel transition-all flex items-center gap-1.5 active:scale-95 shadow-sm">
-              <i data-lucide="play" class="w-3.5 h-3.5 fill-current"></i>
-              <span>Run Code ✨</span>
-            </button>
-          </div>
+        <!-- Header Row -->
+        <div class="flex items-center gap-2.5 border-b border-borderHairline pb-3.5">
+          <span class="w-2.5 h-2.5 rounded-full bg-seafoamMint animate-pulse"></span>
+          <h2 class="text-xl sm:text-2xl font-serif italic text-warmIvory tracking-tight">Technical Skills</h2>
         </div>
 
-        <!-- The Exact Python Snippet requested by the user -->
-        <div class="font-mono text-xs sm:text-[13px] text-slate-300 space-y-1 overflow-x-auto p-4 bg-[#070A14] rounded-2xl border border-white/5 leading-relaxed">
-          <div class="text-slateMuted font-hand text-base pb-1"># Live Python logic developed at Newton School of Technology</div>
-          <div><span class="text-celestialRose">def</span> <span class="text-wisteriaLilac">isPrime</span>(num):</div>
-          <div class="pl-4"><span class="text-celestialRose">if</span> num == <span class="text-butterPeach">1</span>:</div>
-          <div class="pl-8"><span class="text-celestialRose">return</span> <span class="text-wisteriaGlow">False</span></div>
-          <div class="pl-4"><span class="text-celestialRose">for</span> i <span class="text-celestialRose">in</span> range(<span class="text-butterPeach">2</span>, int(num**<span class="text-butterPeach">0.5</span>) + <span class="text-butterPeach">1</span>):</div>
-          <div class="pl-8"><span class="text-celestialRose">if</span> num % i == <span class="text-butterPeach">0</span>:</div>
-          <div class="pl-12"><span class="text-celestialRose">return</span> <span class="text-wisteriaGlow">False</span></div>
-          <div class="pl-4"><span class="text-celestialRose">return</span> <span class="text-wisteriaGlow">True</span></div>
-          <div class="pt-2">n = int(input())</div>
-          <div><span class="text-celestialRose">for</span> num <span class="text-celestialRose">in</span> range(<span class="text-butterPeach">1</span>, n + <span class="text-butterPeach">1</span>):</div>
-          <div class="pl-4"><span class="text-celestialRose">if</span> isPrime(num) == <span class="text-wisteriaGlow">True</span>:</div>
-          <div class="pl-8">print(num, end=<span class="text-seafoamMint">" "</span>)</div>
-        </div>
-
-        <!-- Interactive Terminal Output Display -->
-        <div id="primeConsole" class="p-3.5 rounded-xl bg-seafoamMint/10 border border-seafoamMint/25 text-xs font-mono text-seafoamMint flex flex-wrap items-center justify-between gap-2">
-          <div class="flex items-center gap-2">
-            <span>➜</span>
-            <span id="primeResult">Primes up to 30: <strong>2 3 5 7 11 13 17 19 23 29</strong></span>
-          </div>
-          <span class="text-[10px] text-slateMuted">Execution: 0.12ms ✨</span>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ==================== 6. STORYBOOK BENTO GRID ==================== -->
-    <section class="space-y-6">
-      
-      <div class="border-b border-borderHairline pb-3 flex items-center justify-between">
-        <div>
-          <span class="text-xs font-mono font-semibold uppercase tracking-widest text-wisteriaGlow">Storybook Chapters</span>
-          <h2 class="text-2xl font-serif italic text-warmIvory tracking-tight mt-0.5">Foundations, Accolades &amp; Softcore Vibe</h2>
-        </div>
-        <span class="text-xs font-mono text-slateMuted">Refined &amp; Uncluttered</span>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
-        
-        <!-- CARD A: Academic Rigor & Learning Philosophy (7 cols) -->
-        <div class="md:col-span-7 bg-cardSurface backdrop-blur-xl rounded-3xl p-7 border border-borderHairline space-y-4 flex flex-col justify-between">
-          <div class="space-y-3">
-            <div class="flex items-center justify-between">
-              <span class="px-3 py-1 rounded-full text-xs font-mono text-seafoamMint bg-seafoamMint/10 border border-seafoamMint/25">
-                Curriculum
+        <!-- Inline Rows -->
+        <div class="space-y-4 font-mono text-xs sm:text-sm">
+          
+          <!-- Row 1: Languages -->
+          <div class="flex flex-col sm:flex-row sm:items-center gap-2.5">
+            <span class="text-xs sm:text-sm font-semibold text-seafoamMint uppercase tracking-wider min-w-[105px] flex items-center gap-1.5 flex-shrink-0">
+              <i data-lucide="code" class="w-4 h-4"></i>
+              <span>Languages:</span>
+            </span>
+            <div class="flex flex-wrap items-center gap-2.5">
+              <span class="px-3.5 py-1.5 rounded-full bg-white/5 border border-borderHairline text-warmIvory text-xs sm:text-sm">
+                Python 3
               </span>
-              <span class="text-xs font-mono text-slateMuted">NST Pune • '30</span>
+              <span class="px-3.5 py-1.5 rounded-full bg-white/5 border border-borderHairline text-warmIvory text-xs sm:text-sm">
+                HTML/CSS
+              </span>
+              <span class="px-3.5 py-1.5 rounded-full bg-white/5 border border-borderHairline text-warmIvory text-xs sm:text-sm">
+                Linux CLI
+              </span>
+            </div>
+          </div>
+
+          <!-- Row 2: Tools -->
+          <div class="flex flex-col sm:flex-row sm:items-center gap-2.5">
+            <span class="text-xs sm:text-sm font-semibold text-butterPeach uppercase tracking-wider min-w-[105px] flex items-center gap-1.5 flex-shrink-0">
+              <i data-lucide="git-branch" class="w-4 h-4"></i>
+              <span>Tools:</span>
+            </span>
+            <div class="flex flex-wrap items-center gap-2.5">
+              <span class="px-3.5 py-1.5 rounded-full bg-white/5 border border-borderHairline text-warmIvory text-xs sm:text-sm">
+                Git &amp; GitHub
+              </span>
+              <span class="px-3.5 py-1.5 rounded-full bg-white/5 border border-borderHairline text-warmIvory text-xs sm:text-sm">
+                Vercel
+              </span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 3: S&AI OPEN-SOURCE CONTRIBUTIONS (HIGHEST PRIORITY) ==================== -->
+    <section id="contributions" class="space-y-7 scroll-mt-28">
+      
+      <!-- Section Header with Project Repo Context & Badges -->
+      <div class="border-b border-borderHairline pb-4 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono text-seafoamMint bg-seafoamMint/10 border border-seafoamMint/30">
+              <i data-lucide="git-merge" class="w-3.5 h-3.5"></i>
+              <span>Mandatory Criterion: S&amp;AI Open-Source Contributions</span>
+            </div>
+            <h2 class="text-2xl sm:text-3xl font-serif italic text-warmIvory tracking-tight mt-2">
+              S-AI-Projects / ML-CaPsule
+            </h2>
+          </div>
+
+          <!-- Direct Repo Link & Stats -->
+          <div class="flex items-center gap-2 font-mono text-xs">
+            <a href="https://github.com/S-AI-Projects/ML-CaPsule" target="_blank" rel="noopener noreferrer" class="px-3.5 py-1.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-warmIvory flex items-center gap-1.5 group transition-all">
+              <i data-lucide="github" class="w-3.5 h-3.5 text-seafoamMint"></i>
+              <span>ML-CaPsule Repo</span>
+              <i data-lucide="external-link" class="w-3 h-3 text-slateMuted group-hover:text-warmIvory"></i>
+            </a>
+            <a href="https://github.com/S-AI-Projects/ML-CaPsule/pulls?q=is%3Apr+author%3Ashreyasinha003" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-full bg-seafoamMint/10 border border-seafoamMint/30 text-seafoamMint flex items-center gap-1">
+              <span>Author: @shreyasinha003 (10 PRs)</span>
+            </a>
+          </div>
+        </div>
+
+        <p class="text-sm sm:text-base text-slateMuted leading-relaxed max-w-5xl">
+          Complete verified track record of 10 individual pull requests authored for the central machine learning engineering repository <a href="https://github.com/S-AI-Projects/ML-CaPsule" target="_blank" rel="noopener noreferrer" class="text-seafoamMint hover:underline">S-AI-Projects/ML-CaPsule</a>. Each contribution enforces strict data contracts, leak-free train/validation splits, deterministic model pipelines, and synthetic fixture unit testing.
+        </p>
+
+        <!-- Quick Filter Pills -->
+        <div class="flex flex-wrap items-center gap-2.5 pt-1 font-mono text-xs sm:text-sm">
+          <span class="text-slateMuted text-xs mr-1">Filter:</span>
+          <button onclick="filterPRs('all')" id="filterBtnAll" class="px-3 py-1 rounded-full bg-seafoamMint/20 text-seafoamMint border border-seafoamMint/40 transition-all">All 10 PRs</button>
+          <button onclick="filterPRs('validation')" id="filterBtnValidation" class="px-3 py-1 rounded-full bg-white/5 text-slateMuted hover:text-warmIvory border border-white/5 transition-all">Data &amp; Validation (4)</button>
+          <button onclick="filterPRs('pipelines')" id="filterBtnPipelines" class="px-3 py-1 rounded-full bg-white/5 text-slateMuted hover:text-warmIvory border border-white/5 transition-all">ML Pipelines (3)</button>
+          <button onclick="filterPRs('testing')" id="filterBtnTesting" class="px-3 py-1 rounded-full bg-white/5 text-slateMuted hover:text-warmIvory border border-white/5 transition-all">CI &amp; Stability Testing (3)</button>
+        </div>
+      </div>
+
+      <!-- PRs Grid: All 10 Pull Requests with Task ID, Direct Link, Code Changes, and Technical Rationale -->
+      <div id="prsContainer" class="grid grid-cols-1 lg:grid-cols-2 gap-7 sm:gap-8">
+
+        <!-- PR 1: Task R41-T011 -->
+        <article class="pr-card bg-cardSurface backdrop-blur-xl rounded-3xl p-7 sm:p-8 border border-borderHairline hover:border-seafoamMint/40 transition-all flex flex-col justify-between space-y-5" data-category="validation">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-mono font-semibold bg-seafoamMint/10 text-seafoamMint border border-seafoamMint/30">
+                Task R41-T011
+              </span>
+              <span class="text-xs sm:text-sm font-mono text-slateMuted">Netflix Titles EDA</span>
             </div>
 
-            <h3 class="text-xl font-serif font-bold text-warmIvory">Academic Rigor &amp; Learning Philosophy</h3>
-            <p class="text-xs text-slateMuted leading-relaxed">
-              Grounding computer science in mathematical principles, logic, and self-directed inquiry.
+            <div class="space-y-1">
+              <a href="https://github.com/S-AI-Projects/ML-CaPsule/pull/61" target="_blank" rel="noopener noreferrer" class="text-lg sm:text-xl font-serif font-bold text-warmIvory leading-snug hover:text-seafoamMint transition-colors inline-flex items-center gap-1.5 group">
+                <span>PR #61: EDA Schema Validator &amp; Synthetic Fixtures</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5 text-slateMuted group-hover:text-seafoamMint"></i>
+              </a>
+              <div class="text-xs sm:text-sm font-mono text-wisteriaGlow">Branch: feat(r41-t011)</div>
+            </div>
+
+            <div class="space-y-3">
+              <div class="p-4 sm:p-5 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-1.5">
+                <span class="font-mono text-sm font-semibold text-slate-300 block">Code Modifications:</span>
+                <p class="text-sm sm:text-base text-slateMuted leading-relaxed font-sans">
+                  Implemented an exploratory data analysis (EDA) schema validator, synthetic dataset fixture generator, unit tests, and README documentation for Netflix titles.
+                </p>
+              </div>
+
+              <div class="p-4 sm:p-5 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-1.5">
+                <span class="font-mono text-sm font-semibold text-seafoamMint block">Technical Rationale:</span>
+                <p class="text-sm sm:text-base text-slateMuted leading-relaxed font-sans">
+                  Enforces deterministic type checking, missing-value thresholds, and category range validation before downstream feature engineering.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-borderHairline flex items-center justify-between text-xs sm:text-sm font-mono">
+            <span class="text-slateMuted">Dataset: Netflix Titles</span>
+            <a href="https://github.com/S-AI-Projects/ML-CaPsule/pull/61" target="_blank" rel="noopener noreferrer" class="text-seafoamMint hover:underline flex items-center gap-1">
+              <span>Inspect PR #61</span>
+              <span>→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- PR 2: Task R41-T012 -->
+        <article class="pr-card bg-cardSurface backdrop-blur-xl rounded-3xl p-7 sm:p-8 border border-borderHairline hover:border-wisteriaGlow/40 transition-all flex flex-col justify-between space-y-5" data-category="validation">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-mono font-semibold bg-wisteriaGlow/10 text-wisteriaGlow border border-wisteriaGlow/30">
+                Task R41-T012
+              </span>
+              <span class="text-xs sm:text-sm font-mono text-slateMuted">Rain in Australia</span>
+            </div>
+
+            <div class="space-y-1">
+              <a href="https://github.com/S-AI-Projects/ML-CaPsule/pull/62" target="_blank" rel="noopener noreferrer" class="text-lg sm:text-xl font-serif font-bold text-warmIvory leading-snug hover:text-wisteriaLilac transition-colors inline-flex items-center gap-1.5 group">
+                <span>PR #62: Leak-Free Train/Val Split Guards</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5 text-slateMuted group-hover:text-wisteriaLilac"></i>
+              </a>
+              <div class="text-xs sm:text-sm font-mono text-wisteriaGlow">Branch: feat(r41-t012)</div>
+            </div>
+
+            <div class="space-y-3">
+              <div class="p-4 sm:p-5 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-1.5">
+                <span class="font-mono text-sm font-semibold text-slate-300 block">Code Modifications:</span>
+                <p class="text-sm sm:text-base text-slateMuted leading-relaxed font-sans">
+                  Built leak-free train/validation split guards and preprocessing pipelines for Rain in Australia logistic regression.
+                </p>
+              </div>
+
+              <div class="p-4 sm:p-5 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-1.5">
+                <span class="font-mono text-sm font-semibold text-wisteriaLilac block">Technical Rationale:</span>
+                <p class="text-sm sm:text-base text-slateMuted leading-relaxed font-sans">
+                  Prevents target and statistical leakage across temporal/stratified splits so validation metrics reflect true out-of-sample generalization.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-borderHairline flex items-center justify-between text-xs sm:text-sm font-mono">
+            <span class="text-slateMuted">Model: Logistic Regression</span>
+            <a href="https://github.com/S-AI-Projects/ML-CaPsule/pull/62" target="_blank" rel="noopener noreferrer" class="text-wisteriaLilac hover:underline flex items-center gap-1">
+              <span>Inspect PR #62</span>
+              <span>→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- PR 3: Task R41-T013 -->
+        <article class="pr-card bg-cardSurface backdrop-blur-xl rounded-3xl p-7 sm:p-8 border border-borderHairline hover:border-butterPeach/40 transition-all flex flex-col justify-between space-y-5" data-category="pipelines">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-mono font-semibold bg-butterPeach/10 text-butterPeach border border-butterPeach/30">
+                Task R41-T013
+              </span>
+              <span class="text-xs sm:text-sm font-mono text-slateMuted">MovieLens 100k</span>
+            </div>
+
+            <div class="space-y-1">
+              <a href="https://github.com/S-AI-Projects/ML-CaPsule/pull/63" target="_blank" rel="noopener noreferrer" class="text-lg sm:text-xl font-serif font-bold text-warmIvory leading-snug hover:text-butterPeach transition-colors inline-flex items-center gap-1.5 group">
+                <span>PR #63: Reproducible Baseline &amp; Benchmarks</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5 text-slateMuted group-hover:text-butterPeach"></i>
+              </a>
+              <div class="text-xs sm:text-sm font-mono text-wisteriaGlow">Branch: feat(r41-t013)</div>
+            </div>
+
+            <div class="space-y-3">
+              <div class="p-4 sm:p-5 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-1.5">
+                <span class="font-mono text-sm font-semibold text-slate-300 block">Code Modifications:</span>
+                <p class="text-sm sm:text-base text-slateMuted leading-relaxed font-sans">
+                  Implemented a minimal reproducible baseline, synthetic rating fixtures, and benchmark tests for MovieLens 100k collaborative filtering.
+                </p>
+              </div>
+
+              <div class="p-4 sm:p-5 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-1.5">
+                <span class="font-mono text-sm font-semibold text-butterPeach block">Technical Rationale:</span>
+                <p class="text-sm sm:text-base text-slateMuted leading-relaxed font-sans">
+                  Establishes a deterministic reference error floor (RMSE/MAE) to validate that complex matrix factorization models outperform simple heuristics.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-borderHairline flex items-center justify-between text-xs sm:text-sm font-mono">
+            <span class="text-slateMuted">Domain: Collaborative Filtering</span>
+            <a href="https://github.com/S-AI-Projects/ML-CaPsule/pull/63" target="_blank" rel="noopener noreferrer" class="text-butterPeach hover:underline flex items-center gap-1">
+              <span>Inspect PR #63</span>
+              <span>→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- PR 4: Task R41-T014 -->
+        <article class="pr-card bg-cardSurface backdrop-blur-xl rounded-3xl p-7 sm:p-8 border border-borderHairline hover:border-celestialRose/40 transition-all flex flex-col justify-between space-y-5" data-category="validation">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-mono font-semibold bg-celestialRose/10 text-celestialRose border border-celestialRose/30">
+                Task R41-T014
+              </span>
+              <span class="text-xs sm:text-sm font-mono text-slateMuted">Adult Income</span>
+            </div>
+
+            <div class="space-y-1">
+              <a href="https://github.com/S-AI-Projects/ML-CaPsule/pull/64" target="_blank" rel="noopener noreferrer" class="text-lg sm:text-xl font-serif font-bold text-warmIvory leading-snug hover:text-celestialRose transition-colors inline-flex items-center gap-1.5 group">
+                <span>PR #64: Metric Assertions &amp; Imbalance Fixtures</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5 text-slateMuted group-hover:text-celestialRose"></i>
+              </a>
+              <div class="text-xs sm:text-sm font-mono text-wisteriaGlow">Branch: feat(r41-t014)</div>
+            </div>
+
+            <div class="space-y-3">
+              <div class="p-4 sm:p-5 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-1.5">
+                <span class="font-mono text-sm font-semibold text-slate-300 block">Code Modifications:</span>
+                <p class="text-sm sm:text-base text-slateMuted leading-relaxed font-sans">
+                  Added metric verification assertions and synthetic classification fixtures for Adult income gradient boosting.
+                </p>
+              </div>
+
+              <div class="p-4 sm:p-5 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-1.5">
+                <span class="font-mono text-sm font-semibold text-celestialRose block">Technical Rationale:</span>
+                <p class="text-sm sm:text-base text-slateMuted leading-relaxed font-sans">
+                  Ensures class-imbalance-aware evaluation metrics (ROC-AUC / F1) are computed consistently without threshold or label-encoding drift.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-borderHairline flex items-center justify-between text-xs sm:text-sm font-mono">
+            <span class="text-slateMuted">Model: Gradient Boosting</span>
+            <a href="https://github.com/S-AI-Projects/ML-CaPsule/pull/64" target="_blank" rel="noopener noreferrer" class="text-celestialRose hover:underline flex items-center gap-1">
+              <span>Inspect PR #64</span>
+              <span>→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- PR 5: Task R41-T015 -->
+        <article class="pr-card bg-cardSurface backdrop-blur-xl rounded-3xl p-7 sm:p-8 border border-borderHairline hover:border-seafoamMint/40 transition-all flex flex-col justify-between space-y-5" data-category="pipelines">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-mono font-semibold bg-seafoamMint/10 text-seafoamMint border border-seafoamMint/30">
+                Task R41-T015
+              </span>
+              <span class="text-xs sm:text-sm font-mono text-slateMuted">Glass Identification</span>
+            </div>
+
+            <div class="space-y-1">
+              <a href="https://github.com/S-AI-Projects/ML-CaPsule/pull/65" target="_blank" rel="noopener noreferrer" class="text-lg sm:text-xl font-serif font-bold text-warmIvory leading-snug hover:text-seafoamMint transition-colors inline-flex items-center gap-1.5 group">
+                <span>PR #65: Feature Scaling &amp; Imputation Pipeline</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5 text-slateMuted group-hover:text-seafoamMint"></i>
+              </a>
+              <div class="text-xs sm:text-sm font-mono text-wisteriaGlow">Branch: feat(r41-t015)</div>
+            </div>
+
+            <div class="space-y-3">
+              <div class="p-4 sm:p-5 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-1.5">
+                <span class="font-mono text-sm font-semibold text-slate-300 block">Code Modifications:</span>
+                <p class="text-sm sm:text-base text-slateMuted leading-relaxed font-sans">
+                  Encapsulated feature scaling and imputation steps inside an explicit pipeline for Glass identification k-NN.
+                </p>
+              </div>
+
+              <div class="p-4 sm:p-5 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-1.5">
+                <span class="font-mono text-sm font-semibold text-seafoamMint block">Technical Rationale:</span>
+                <p class="text-sm sm:text-base text-slateMuted leading-relaxed font-sans">
+                  Because k-NN relies on Euclidean distance, explicit feature scaling prevents high-variance chemical attributes from dominating nearest-neighbor distances.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-borderHairline flex items-center justify-between text-xs sm:text-sm font-mono">
+            <span class="text-slateMuted">Model: k-Nearest Neighbors</span>
+            <a href="https://github.com/S-AI-Projects/ML-CaPsule/pull/65" target="_blank" rel="noopener noreferrer" class="text-seafoamMint hover:underline flex items-center gap-1">
+              <span>Inspect PR #65</span>
+              <span>→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- PR 6: Task R41-T016 -->
+        <article class="pr-card bg-cardSurface backdrop-blur-xl rounded-3xl p-7 sm:p-8 border border-borderHairline hover:border-wisteriaGlow/40 transition-all flex flex-col justify-between space-y-5" data-category="testing">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-mono font-semibold bg-wisteriaGlow/10 text-wisteriaGlow border border-wisteriaGlow/30">
+                Task R41-T016
+              </span>
+              <span class="text-xs sm:text-sm font-mono text-slateMuted">Bank Marketing</span>
+            </div>
+
+            <div class="space-y-1">
+              <a href="https://github.com/S-AI-Projects/ML-CaPsule/pull/66" target="_blank" rel="noopener noreferrer" class="text-lg sm:text-xl font-serif font-bold text-warmIvory leading-snug hover:text-wisteriaLilac transition-colors inline-flex items-center gap-1.5 group">
+                <span>PR #66: Bounded-Iteration CPU Smoke Test</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5 text-slateMuted group-hover:text-wisteriaLilac"></i>
+              </a>
+              <div class="text-xs sm:text-sm font-mono text-wisteriaGlow">Branch: feat(r41-t016)</div>
+            </div>
+
+            <div class="space-y-3">
+              <div class="p-4 sm:p-5 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-1.5">
+                <span class="font-mono text-sm font-semibold text-slate-300 block">Code Modifications:</span>
+                <p class="text-sm sm:text-base text-slateMuted leading-relaxed font-sans">
+                  Configured a bounded-iteration CPU smoke test and lightweight fixture runner for Bank marketing logistic regression.
+                </p>
+              </div>
+
+              <div class="p-4 sm:p-5 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-1.5">
+                <span class="font-mono text-sm font-semibold text-wisteriaLilac block">Technical Rationale:</span>
+                <p class="text-sm sm:text-base text-slateMuted leading-relaxed font-sans">
+                  Guarantees fast, deterministic CI verification of convergence and API contracts without exhausting compute resources.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-borderHairline flex items-center justify-between text-xs sm:text-sm font-mono">
+            <span class="text-slateMuted">Test Suite: Fast CPU Smoke CI</span>
+            <a href="https://github.com/S-AI-Projects/ML-CaPsule/pull/66" target="_blank" rel="noopener noreferrer" class="text-wisteriaLilac hover:underline flex items-center gap-1">
+              <span>Inspect PR #66</span>
+              <span>→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- PR 7: Task R41-T017 -->
+        <article class="pr-card bg-cardSurface backdrop-blur-xl rounded-3xl p-7 sm:p-8 border border-borderHairline hover:border-butterPeach/40 transition-all flex flex-col justify-between space-y-5" data-category="validation">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-mono font-semibold bg-butterPeach/10 text-butterPeach border border-butterPeach/30">
+                Task R41-T017
+              </span>
+              <span class="text-xs sm:text-sm font-mono text-slateMuted">Olivetti Faces PCA</span>
+            </div>
+
+            <div class="space-y-1">
+              <a href="https://github.com/S-AI-Projects/ML-CaPsule/pull/67" target="_blank" rel="noopener noreferrer" class="text-lg sm:text-xl font-serif font-bold text-warmIvory leading-snug hover:text-butterPeach transition-colors inline-flex items-center gap-1.5 group">
+                <span>PR #67: Random-Seed Locking &amp; Config Serialization</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5 text-slateMuted group-hover:text-butterPeach"></i>
+              </a>
+              <div class="text-xs sm:text-sm font-mono text-wisteriaGlow">Branch: feat(r41-t017)</div>
+            </div>
+
+            <div class="space-y-3">
+              <div class="p-4 sm:p-5 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-1.5">
+                <span class="font-mono text-sm font-semibold text-slate-300 block">Code Modifications:</span>
+                <p class="text-sm sm:text-base text-slateMuted leading-relaxed font-sans">
+                  Added deterministic random-seed locking and hyperparameter config serialization for Olivetti faces PCA eigenfaces.
+                </p>
+              </div>
+
+              <div class="p-4 sm:p-5 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-1.5">
+                <span class="font-mono text-sm font-semibold text-butterPeach block">Technical Rationale:</span>
+                <p class="text-sm sm:text-base text-slateMuted leading-relaxed font-sans">
+                  Ensures identical principal component projections and explained-variance ratios across repeated runs and environments.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-borderHairline flex items-center justify-between text-xs sm:text-sm font-mono">
+            <span class="text-slateMuted">Method: PCA Eigenfaces</span>
+            <a href="https://github.com/S-AI-Projects/ML-CaPsule/pull/67" target="_blank" rel="noopener noreferrer" class="text-butterPeach hover:underline flex items-center gap-1">
+              <span>Inspect PR #67</span>
+              <span>→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- PR 8: Task R41-T018 -->
+        <article class="pr-card bg-cardSurface backdrop-blur-xl rounded-3xl p-7 sm:p-8 border border-borderHairline hover:border-celestialRose/40 transition-all flex flex-col justify-between space-y-5" data-category="testing">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-mono font-semibold bg-celestialRose/10 text-celestialRose border border-celestialRose/30">
+                Task R41-T018
+              </span>
+              <span class="text-xs sm:text-sm font-mono text-slateMuted">Titanic Decision Trees</span>
+            </div>
+
+            <div class="space-y-1">
+              <a href="https://github.com/S-AI-Projects/ML-CaPsule/pull/68" target="_blank" rel="noopener noreferrer" class="text-lg sm:text-xl font-serif font-bold text-warmIvory leading-snug hover:text-celestialRose transition-colors inline-flex items-center gap-1.5 group">
+                <span>PR #68: Decision-Path Inspection &amp; Diagnostics</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5 text-slateMuted group-hover:text-celestialRose"></i>
+              </a>
+              <div class="text-xs sm:text-sm font-mono text-wisteriaGlow">Branch: feat(r41-t018)</div>
+            </div>
+
+            <div class="space-y-3">
+              <div class="p-4 sm:p-5 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-1.5">
+                <span class="font-mono text-sm font-semibold text-slate-300 block">Code Modifications:</span>
+                <p class="text-sm sm:text-base text-slateMuted leading-relaxed font-sans">
+                  Built decision-path inspection utilities and diagnostic unit tests to trace misclassified samples in Titanic survival decision trees.
+                </p>
+              </div>
+
+              <div class="p-4 sm:p-5 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-1.5">
+                <span class="font-mono text-sm font-semibold text-celestialRose block">Technical Rationale:</span>
+                <p class="text-sm sm:text-base text-slateMuted leading-relaxed font-sans">
+                  Provides interpretable rule-level explanations for false positives/negatives to diagnose overfitting on sparse passenger subgroups.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-borderHairline flex items-center justify-between text-xs sm:text-sm font-mono">
+            <span class="text-slateMuted">Model: Decision Trees</span>
+            <a href="https://github.com/S-AI-Projects/ML-CaPsule/pull/68" target="_blank" rel="noopener noreferrer" class="text-celestialRose hover:underline flex items-center gap-1">
+              <span>Inspect PR #68</span>
+              <span>→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- PR 9: Task R41-T019 -->
+        <article class="pr-card bg-cardSurface backdrop-blur-xl rounded-3xl p-7 sm:p-8 border border-borderHairline hover:border-seafoamMint/40 transition-all flex flex-col justify-between space-y-5" data-category="testing">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-mono font-semibold bg-seafoamMint/10 text-seafoamMint border border-seafoamMint/30">
+                Task R41-T019
+              </span>
+              <span class="text-xs sm:text-sm font-mono text-slateMuted">Power Plant Regression</span>
+            </div>
+
+            <div class="space-y-1">
+              <a href="https://github.com/S-AI-Projects/ML-CaPsule/pull/69" target="_blank" rel="noopener noreferrer" class="text-lg sm:text-xl font-serif font-bold text-warmIvory leading-snug hover:text-seafoamMint transition-colors inline-flex items-center gap-1.5 group">
+                <span>PR #69: Perturbation Sensitivity &amp; Fixtures</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5 text-slateMuted group-hover:text-seafoamMint"></i>
+              </a>
+              <div class="text-xs sm:text-sm font-mono text-wisteriaGlow">Branch: feat(r41-t019)</div>
+            </div>
+
+            <div class="space-y-3">
+              <div class="p-4 sm:p-5 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-1.5">
+                <span class="font-mono text-sm font-semibold text-slate-300 block">Code Modifications:</span>
+                <p class="text-sm sm:text-base text-slateMuted leading-relaxed font-sans">
+                  Implemented input perturbation sensitivity tests and fixture assertions for Combined-cycle power plant linear regression.
+                </p>
+              </div>
+
+              <div class="p-4 sm:p-5 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-1.5">
+                <span class="font-mono text-sm font-semibold text-seafoamMint block">Technical Rationale:</span>
+                <p class="text-sm sm:text-base text-slateMuted leading-relaxed font-sans">
+                  Verifies numerical stability and bounded prediction variance under small Gaussian noise on ambient sensor inputs.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-borderHairline flex items-center justify-between text-xs sm:text-sm font-mono">
+            <span class="text-slateMuted">Model: Linear Regression</span>
+            <a href="https://github.com/S-AI-Projects/ML-CaPsule/pull/69" target="_blank" rel="noopener noreferrer" class="text-seafoamMint hover:underline flex items-center gap-1">
+              <span>Inspect PR #69</span>
+              <span>→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- PR 10: Task R41-T020 -->
+        <article class="pr-card bg-cardSurface backdrop-blur-xl rounded-3xl p-7 sm:p-8 border border-borderHairline hover:border-wisteriaGlow/40 transition-all flex flex-col justify-between space-y-5" data-category="pipelines">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-mono font-semibold bg-wisteriaGlow/10 text-wisteriaGlow border border-wisteriaGlow/30">
+                Task R41-T020
+              </span>
+              <span class="text-xs sm:text-sm font-mono text-slateMuted">Mushroom Edibility</span>
+            </div>
+
+            <div class="space-y-1">
+              <a href="https://github.com/S-AI-Projects/ML-CaPsule/pull/70" target="_blank" rel="noopener noreferrer" class="text-lg sm:text-xl font-serif font-bold text-warmIvory leading-snug hover:text-wisteriaLilac transition-colors inline-flex items-center gap-1.5 group">
+                <span>PR #70: Model Serialization &amp; Inference API</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5 text-slateMuted group-hover:text-wisteriaLilac"></i>
+              </a>
+              <div class="text-xs sm:text-sm font-mono text-wisteriaGlow">Branch: feat(r41-t020)</div>
+            </div>
+
+            <div class="space-y-3">
+              <div class="p-4 sm:p-5 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-1.5">
+                <span class="font-mono text-sm font-semibold text-slate-300 block">Code Modifications:</span>
+                <p class="text-sm sm:text-base text-slateMuted leading-relaxed font-sans">
+                  Defined a standardized model serialization and inference interface (<code class="text-wisteriaLilac">save</code>/<code class="text-wisteriaLilac">load</code>/<code class="text-wisteriaLilac">predict</code>) for Mushroom edibility Naive Bayes.
+                </p>
+              </div>
+
+              <div class="p-4 sm:p-5 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-1.5">
+                <span class="font-mono text-sm font-semibold text-wisteriaLilac block">Technical Rationale:</span>
+                <p class="text-sm sm:text-base text-slateMuted leading-relaxed font-sans">
+                  Decouples model training from inference serving while preserving categorical feature encodings across serialization boundaries.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-borderHairline flex items-center justify-between text-xs sm:text-sm font-mono">
+            <span class="text-slateMuted">Model: Naive Bayes (Serialization)</span>
+            <a href="https://github.com/S-AI-Projects/ML-CaPsule/pull/70" target="_blank" rel="noopener noreferrer" class="text-wisteriaLilac hover:underline flex items-center gap-1">
+              <span>Inspect PR #70</span>
+              <span>→</span>
+            </a>
+          </div>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- ==================== SECTION 4: FEATURED TECHNICAL PROJECTS (3 FULL CASE STUDIES) ==================== -->
+    <section id="projects" class="space-y-8 sm:space-y-10 scroll-mt-28">
+      
+      <div class="border-b border-borderHairline pb-3 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <span class="text-xs sm:text-sm font-mono font-semibold uppercase tracking-widest text-butterPeach">Production &amp; Research</span>
+          <h2 class="text-2xl sm:text-3xl font-serif italic text-warmIvory tracking-tight mt-0.5">Featured Technical Projects</h2>
+        </div>
+        <span class="text-xs sm:text-sm font-mono text-slateMuted">Solo-Authored Web Systems &amp; LLM Tooling</span>
+      </div>
+
+      <div class="space-y-10">
+
+        <!-- PROJECT 1: Perplexity Explorer -->
+        <article class="border-beam-magical" style="--beam-glow-color: rgba(167, 243, 208, 0.45);">
+          <div class="bg-cardSurface backdrop-blur-xl rounded-[23px] p-8 sm:p-10 space-y-7 sm:space-y-8">
+            
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-borderHairline pb-5">
+              <div class="space-y-1.5">
+                <div class="flex items-center gap-2.5">
+                  <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-mono bg-seafoamMint/10 text-seafoamMint border border-seafoamMint/25">Case Study 01</span>
+                  <span class="text-xs sm:text-sm font-mono text-slateMuted">In-Browser LLM Inference</span>
+                </div>
+                <h3 class="text-2xl sm:text-3xl font-serif font-bold text-warmIvory">Perplexity Explorer</h3>
+                <p class="text-base sm:text-lg text-slateMuted font-sans">Client-Side LLM Perplexity &amp; Surprisal Visualizer</p>
+              </div>
+
+              <!-- Action Links -->
+              <div class="flex flex-wrap items-center gap-2.5 font-mono">
+                <a href="https://perplexityexplorer-vert.vercel.app" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full font-medium text-sm text-midnightTwilight bg-seafoamMint hover:bg-emerald-300 shadow-sm transition-all flex items-center gap-1.5">
+                  <i data-lucide="play" class="w-4 h-4 fill-current"></i>
+                  <span>Live App Demo</span>
+                </a>
+                <a href="https://github.com/shreyasinha003/perplexity-explorer" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full font-medium text-sm bg-white/5 hover:bg-white/10 border border-white/10 text-warmIvory transition-all flex items-center gap-1.5 group">
+                  <i data-lucide="github" class="w-4 h-4 text-slateMuted group-hover:text-warmIvory"></i>
+                  <span>GitHub Repo</span>
+                  <i data-lucide="external-link" class="w-3.5 h-3.5 text-slateMuted group-hover:text-warmIvory"></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- 4 Structured Case Study Pillars -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
+              
+              <div class="p-6 sm:p-7 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-2.5">
+                <div class="flex items-center gap-2 text-base font-semibold text-warmIvory">
+                  <i data-lucide="alert-circle" class="w-4 h-4 text-seafoamMint"></i>
+                  <span>Problem Statement</span>
+                </div>
+                <p class="text-base sm:text-[17px] text-slateMuted leading-relaxed font-sans">
+                  Understanding how autoregressive language models assign token-level probabilities and compute perplexity typically requires heavy Python GPU environments and opaque backend APIs, making real-time exploration inaccessible.
+                </p>
+              </div>
+
+              <div class="p-6 sm:p-7 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-2.5">
+                <div class="flex items-center gap-2 text-base font-semibold text-warmIvory">
+                  <i data-lucide="layers" class="w-4 h-4 text-wisteriaLilac"></i>
+                  <span>Solution Architecture</span>
+                </div>
+                <p class="text-base sm:text-[17px] text-slateMuted leading-relaxed font-sans">
+                  Built a single-file, zero-backend browser application powered by Transformers.js (<code class="text-wisteriaLilac font-mono text-sm sm:text-base">Xenova/distilgpt2</code>) running WebAssembly/ONNX inference directly in the browser, featuring interactive token log-probability breakdowns, sliding-window perplexity simulations, and real-time surprisal heatmaps.
+                </p>
+              </div>
+
+              <div class="p-6 sm:p-7 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-2.5">
+                <div class="flex items-center gap-2 text-base font-semibold text-warmIvory">
+                  <i data-lucide="code-2" class="w-4 h-4 text-butterPeach"></i>
+                  <span>Tech Stack</span>
+                </div>
+                <p class="text-sm sm:text-base text-slateMuted leading-relaxed font-mono">
+                  HTML5, CSS3, Vanilla JavaScript (ES6+), Transformers.js (<code class="text-butterPeach font-mono">Xenova/distilgpt2</code>), ONNX Runtime Web, Vercel Edge.
+                </p>
+              </div>
+
+              <div class="p-6 sm:p-7 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-2.5">
+                <div class="flex items-center gap-2 text-base font-semibold text-warmIvory">
+                  <i data-lucide="user-check" class="w-4 h-4 text-celestialRose"></i>
+                  <span>Individual Contribution</span>
+                </div>
+                <p class="text-base sm:text-[17px] text-slateMuted leading-relaxed font-sans">
+                  Solo developer — architected client-side model loading, attention-mask/position-ID tensor handling, subword logit processing, and interactive pastel UI.
+                </p>
+              </div>
+
+            </div>
+
+          </div>
+        </article>
+
+        <!-- PROJECT 2: LLM Pipeline Explorer -->
+        <article class="border-beam-magical" style="--beam-glow-color: rgba(192, 132, 252, 0.45);">
+          <div class="bg-cardSurface backdrop-blur-xl rounded-[23px] p-8 sm:p-10 space-y-7 sm:space-y-8">
+            
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-borderHairline pb-5">
+              <div class="space-y-1.5">
+                <div class="flex items-center gap-2.5">
+                  <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-mono bg-wisteriaGlow/10 text-wisteriaGlow border border-wisteriaGlow/25">Case Study 02</span>
+                  <span class="text-xs sm:text-sm font-mono text-slateMuted">NLP Visualizer</span>
+                </div>
+                <h3 class="text-2xl sm:text-3xl font-serif font-bold text-warmIvory">LLM Pipeline Explorer</h3>
+                <p class="text-base sm:text-lg text-slateMuted font-sans">End-to-End Transformer Inference Visualizer</p>
+              </div>
+
+              <!-- Action Links -->
+              <div class="flex flex-wrap items-center gap-2.5 font-mono">
+                <a href="https://llm-pipeline-visualizer-nine.vercel.app" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full font-medium text-sm text-midnightTwilight bg-wisteriaLilac hover:bg-white shadow-sm transition-all flex items-center gap-1.5">
+                  <i data-lucide="play" class="w-4 h-4 fill-current"></i>
+                  <span>Live App Demo</span>
+                </a>
+                <a href="https://github.com/shreyasinha003/llm-pipeline-visualizer" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full font-medium text-sm bg-white/5 hover:bg-white/10 border border-white/10 text-warmIvory transition-all flex items-center gap-1.5 group">
+                  <i data-lucide="github" class="w-4 h-4 text-slateMuted group-hover:text-warmIvory"></i>
+                  <span>GitHub Repo</span>
+                  <i data-lucide="external-link" class="w-3.5 h-3.5 text-slateMuted group-hover:text-warmIvory"></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- 4 Structured Case Study Pillars -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
+              
+              <div class="p-6 sm:p-7 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-2.5">
+                <div class="flex items-center gap-2 text-base font-semibold text-warmIvory">
+                  <i data-lucide="alert-circle" class="w-4 h-4 text-wisteriaLilac"></i>
+                  <span>Problem Statement</span>
+                </div>
+                <p class="text-base sm:text-[17px] text-slateMuted leading-relaxed font-sans">
+                  Beginners studying modern NLP often struggle to visualize how raw text transforms through tokenization, vector embeddings, self-attention layers, and softmax sampling.
+                </p>
+              </div>
+
+              <div class="p-6 sm:p-7 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-2.5">
+                <div class="flex items-center gap-2 text-base font-semibold text-warmIvory">
+                  <i data-lucide="layers" class="w-4 h-4 text-seafoamMint"></i>
+                  <span>Solution Architecture</span>
+                </div>
+                <p class="text-base sm:text-[17px] text-slateMuted leading-relaxed font-sans">
+                  Engineered an interactive step-by-step pipeline explorer that breaks down subword tokenization, high-dimensional embedding geometry, and temperature/top-k decoding stages in real time.
+                </p>
+              </div>
+
+              <div class="p-6 sm:p-7 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-2.5">
+                <div class="flex items-center gap-2 text-base font-semibold text-warmIvory">
+                  <i data-lucide="code-2" class="w-4 h-4 text-butterPeach"></i>
+                  <span>Tech Stack</span>
+                </div>
+                <p class="text-sm sm:text-base text-slateMuted leading-relaxed font-mono">
+                  HTML5, Tailwind CSS, Vanilla JavaScript (ES6+), SVG Vector Canvas, Vercel.
+                </p>
+              </div>
+
+              <div class="p-6 sm:p-7 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-2.5">
+                <div class="flex items-center gap-2 text-base font-semibold text-warmIvory">
+                  <i data-lucide="user-check" class="w-4 h-4 text-celestialRose"></i>
+                  <span>Individual Contribution</span>
+                </div>
+                <p class="text-base sm:text-[17px] text-slateMuted leading-relaxed font-sans">
+                  Solo developer — designed the visual stage transitions, interactive token inspectors, parameter controls, and responsive layout.
+                </p>
+              </div>
+
+            </div>
+
+          </div>
+        </article>
+
+        <!-- PROJECT 3: Playground Studio -->
+        <article class="border-beam-magical" style="--beam-glow-color: rgba(254, 215, 170, 0.45);">
+          <div class="bg-cardSurface backdrop-blur-xl rounded-[23px] p-8 sm:p-10 space-y-7 sm:space-y-8">
+            
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-borderHairline pb-5">
+              <div class="space-y-1.5">
+                <div class="flex items-center gap-2.5">
+                  <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-mono bg-butterPeach/10 text-butterPeach border border-butterPeach/25">Case Study 03</span>
+                  <span class="text-xs sm:text-sm font-mono text-slateMuted">Prompt Engineering Studio</span>
+                </div>
+                <h3 class="text-2xl sm:text-3xl font-serif font-bold text-warmIvory">Playground Studio</h3>
+                <p class="text-base sm:text-lg text-slateMuted font-sans">Interactive LLM Prompt &amp; Parameter Sandbox</p>
+              </div>
+
+              <!-- Action Links -->
+              <div class="flex flex-wrap items-center gap-2.5 font-mono">
+                <a href="https://playground-studio-seven.vercel.app" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full font-medium text-sm text-midnightTwilight bg-butterPeach hover:bg-amber-200 shadow-sm transition-all flex items-center gap-1.5">
+                  <i data-lucide="play" class="w-4 h-4 fill-current"></i>
+                  <span>Live App Demo</span>
+                </a>
+                <a href="https://github.com/shreyasinha003/playground-studio" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full font-medium text-sm bg-white/5 hover:bg-white/10 border border-white/10 text-warmIvory transition-all flex items-center gap-1.5 group">
+                  <i data-lucide="github" class="w-4 h-4 text-slateMuted group-hover:text-warmIvory"></i>
+                  <span>GitHub Repo</span>
+                  <i data-lucide="external-link" class="w-3.5 h-3.5 text-slateMuted group-hover:text-warmIvory"></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- 4 Structured Case Study Pillars -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
+              
+              <div class="p-6 sm:p-7 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-2.5">
+                <div class="flex items-center gap-2 text-base font-semibold text-warmIvory">
+                  <i data-lucide="alert-circle" class="w-4 h-4 text-butterPeach"></i>
+                  <span>Problem Statement</span>
+                </div>
+                <p class="text-base sm:text-[17px] text-slateMuted leading-relaxed font-sans">
+                  Testing how system prompts, temperature, and token limits alter LLM outputs requires an uncluttered experimentation workspace without setup friction.
+                </p>
+              </div>
+
+              <div class="p-6 sm:p-7 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-2.5">
+                <div class="flex items-center gap-2 text-base font-semibold text-warmIvory">
+                  <i data-lucide="layers" class="w-4 h-4 text-seafoamMint"></i>
+                  <span>Solution Architecture</span>
+                </div>
+                <p class="text-base sm:text-[17px] text-slateMuted leading-relaxed font-sans">
+                  Created a lightweight, pastel-themed LLM playground interface supporting structured prompt testing, parameter tuning controls, and real-time response inspection.
+                </p>
+              </div>
+
+              <div class="p-6 sm:p-7 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-2.5">
+                <div class="flex items-center gap-2 text-base font-semibold text-warmIvory">
+                  <i data-lucide="code-2" class="w-4 h-4 text-wisteriaLilac"></i>
+                  <span>Tech Stack</span>
+                </div>
+                <p class="text-sm sm:text-base text-slateMuted leading-relaxed font-mono">
+                  HTML5, CSS3, JavaScript (ES6+), Vercel.
+                </p>
+              </div>
+
+              <div class="p-6 sm:p-7 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-2.5">
+                <div class="flex items-center gap-2 text-base font-semibold text-warmIvory">
+                  <i data-lucide="user-check" class="w-4 h-4 text-celestialRose"></i>
+                  <span>Individual Contribution</span>
+                </div>
+                <p class="text-base sm:text-[17px] text-slateMuted leading-relaxed font-sans">
+                  Solo developer — built the prompt workbench UI, state controls, parameter slider models, and Vercel deployment pipeline.
+                </p>
+              </div>
+
+            </div>
+
+          </div>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- ==================== SECTION 5: EDUCATION & VERIFIED ACHIEVEMENTS ==================== -->
+    <section id="education" class="space-y-6 scroll-mt-28">
+      
+      <div class="border-b border-borderHairline pb-3 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <span class="text-xs font-mono font-semibold uppercase tracking-widest text-wisteriaGlow">Academic &amp; Co-Curricular</span>
+          <h2 class="text-2xl sm:text-3xl font-serif italic text-warmIvory tracking-tight mt-0.5">Education &amp; Verified Achievements</h2>
+        </div>
+        <span class="text-xs font-mono text-slateMuted">Institutional Dates &amp; Public Records</span>
+      </div>
+
+      <!-- Education & Vibe Corner: Side-by-Side 50/50 Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        
+        <!-- CARD 1: Formal Education -->
+        <div class="bg-cardSurface backdrop-blur-xl rounded-3xl p-8 sm:p-9 border border-borderHairline space-y-6 flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3.5 py-1 rounded-full text-xs sm:text-sm font-mono text-seafoamMint bg-seafoamMint/10 border border-seafoamMint/25">
+                Undergraduate Degree
+              </span>
+              <span class="text-xs sm:text-sm font-mono text-slateMuted">August 2026 – May 2030 (Expected)</span>
+            </div>
+
+            <div class="space-y-1.5">
+              <h3 class="text-xl sm:text-2xl font-serif font-bold text-warmIvory">B.Tech in Computer Science &amp; Engineering</h3>
+              <p class="text-sm sm:text-base font-semibold text-wisteriaLilac">Newton School of Technology, Pune</p>
+            </div>
+
+            <p class="text-sm sm:text-base text-slateMuted leading-relaxed font-sans">
+              Foundational coursework in computational mathematics, machine learning theory, systems programming, and production software engineering practices.
             </p>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-xs">
-              <div class="p-3 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-1">
-                <span class="font-bold text-warmIvory block">Problem Solving &amp; Logic</span>
-                <p class="text-[11px] text-slateMuted">Procedural loops, condition validations, and algorithm efficiency in Python.</p>
-              </div>
-              <div class="p-3 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-1">
-                <span class="font-bold text-warmIvory block">Computational Physics</span>
-                <p class="text-[11px] text-slateMuted">Signal dynamics, physical models, and foundational semiconductor reasoning.</p>
+            <div class="p-4 sm:p-5 rounded-2xl bg-midnightTwilight/80 border border-borderHairline space-y-2.5">
+              <span class="font-bold text-warmIvory block font-mono text-xs sm:text-sm text-seafoamMint uppercase">Relevant Coursework:</span>
+              <div class="flex flex-wrap gap-2 font-mono text-xs sm:text-sm">
+                <span class="px-3 py-1.5 rounded-lg bg-white/5 text-warmIvory border border-borderHairline">(S&amp;AI)</span>
+                <span class="px-3 py-1.5 rounded-lg bg-white/5 text-warmIvory border border-borderHairline">Python Programming</span>
+                <span class="px-3 py-1.5 rounded-lg bg-white/5 text-warmIvory border border-borderHairline">Discrete Mathematics</span>
+                <span class="px-3 py-1.5 rounded-lg bg-white/5 text-warmIvory border border-borderHairline">Linux &amp; Git</span>
               </div>
             </div>
           </div>
 
-          <div class="pt-4 border-t border-borderHairline flex items-center justify-between text-xs font-mono text-slateMuted">
-            <span>First Principles</span>
+          <div class="pt-4 border-t border-borderHairline flex items-center justify-between text-xs sm:text-sm font-mono text-slateMuted">
+            <span>NST Pune</span>
             <span class="text-seafoamMint">Class of 2030</span>
           </div>
         </div>
 
-        <!-- CARD B: The "Softcore" Vibe Corner (5 cols) Styled as a Sticky Note with Washi Tape -->
-        <div class="md:col-span-5 relative sticky-note rounded-3xl p-7 flex flex-col justify-between">
+        <!-- CARD 2: The "Softcore" Vibe Corner Styled as a Sticky Note with Washi Tape -->
+        <div class="relative bg-gradient-to-br from-[#1A1F35] to-[#121628] border border-celestialRose/20 rounded-3xl p-8 sm:p-9 flex flex-col justify-between shadow-2xl space-y-6">
           <!-- Storybook Washi Tape Flourish at top -->
           <div class="washi-tape"></div>
 
-          <div class="space-y-3 pt-1">
-            <div class="flex items-center justify-between">
-              <span class="px-2.5 py-0.5 rounded-full text-xs font-mono text-celestialRose bg-celestialRose/10 border border-celestialRose/20">
+          <div class="space-y-4 pt-1">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-mono text-celestialRose bg-celestialRose/10 border border-celestialRose/20">
                 Behind The IDE
               </span>
-              <span class="text-xs font-mono text-slateMuted">Vibe Corner</span>
+              <span class="text-xs sm:text-sm font-mono text-slateMuted">Vibe Corner</span>
             </div>
 
-            <h3 class="text-xl font-serif font-bold text-warmIvory">The "Softcore" Space</h3>
+            <h3 class="text-xl sm:text-2xl font-serif font-bold text-warmIvory">The "Softcore" Space</h3>
             
-            <p class="font-hand text-base sm:text-lg text-wisteriaLilac leading-snug">
+            <p class="font-hand text-lg sm:text-xl text-wisteriaLilac leading-relaxed">
               "When I step away from code, I curate quiet spaces, capture analog memories on 35mm film, write reflective poetry, and pour fresh coffee before long problem-solving sprints."
             </p>
 
-            <div class="space-y-1 text-xs font-mono text-slateMuted pt-1">
+            <div class="space-y-2 text-xs sm:text-sm font-mono text-slateMuted pt-1">
               <div>✦ Writing poetry to decompress thoughts</div>
               <div>✦ Film photography &amp; warm natural lighting</div>
-              <div>✦ High emotional intelligence &amp; listening</div>
+              <div>✦ High emotional intelligence &amp; active listening</div>
             </div>
           </div>
 
-          <div class="pt-4 mt-3 border-t border-white/10 text-xs font-mono text-slateMuted flex items-center justify-between">
+          <div class="pt-4 mt-3 border-t border-white/10 text-xs sm:text-sm font-mono text-slateMuted flex items-center justify-between">
             <span>Mindfulness</span>
-            <span class="text-celestialRose font-hand text-base">Shreya's Desk ☕</span>
+            <span class="text-celestialRose font-hand text-base sm:text-lg">Shreya's Desk ☕</span>
           </div>
         </div>
 
-        <!-- CARD C: NTPC Debate Champion (6 cols) -->
-        <div class="md:col-span-6 bg-cardSurface backdrop-blur-xl rounded-3xl p-7 border border-borderHairline space-y-3 flex flex-col justify-between">
-          <div class="space-y-3">
-            <div class="flex items-center justify-between">
-              <span class="px-3 py-1 rounded-full text-xs font-mono text-wisteriaGlow bg-wisteriaGlow/10 border border-wisteriaGlow/25 flex items-center gap-1.5">
-                <i data-lucide="trophy" class="w-3.5 h-3.5"></i>
-                <span>NTPC Debate Champion</span>
+      </div>
+
+      <!-- 3 Key Achievements Grid: Spacious 3-Column Layout -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+        
+        <!-- CARD 3: Hacktober Hack Day 2026 -->
+        <div class="bg-cardSurface backdrop-blur-xl rounded-3xl p-7 sm:p-8 border border-borderHairline space-y-5 flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-mono text-butterPeach bg-butterPeach/10 border border-butterPeach/25 flex items-center gap-1.5">
+                <i data-lucide="award" class="w-4 h-4"></i>
+                <span>Hackathon</span>
               </span>
-              <span class="text-xs font-mono text-slateMuted">National</span>
+              <span class="text-xs sm:text-sm font-mono text-slateMuted">Oct 24–25, 2026</span>
             </div>
 
-            <h3 class="text-lg font-serif font-bold text-warmIvory">Parliamentary Debate &amp; Public Oratory</h3>
-            <p class="text-xs text-slateMuted leading-relaxed">
-              Multiple-time winner across prestigious debate tournaments organized by NTPC. Specializing in rapid rebuttal under strict adjudicator rubrics, policy analysis, and persuasive delivery.
+            <div class="space-y-1.5">
+              <h3 class="text-xl sm:text-2xl font-serif font-bold text-warmIvory">Hacktober Hack Day 2026</h3>
+              <p class="text-xs sm:text-sm font-mono text-butterPeach">Newton School of Technology, Pune</p>
+            </div>
+
+            <p class="text-sm sm:text-base text-slateMuted leading-relaxed font-sans">
+              Built civic-issue web prototype <strong class="text-warmIvory">jansetu</strong> during the intensive 36-hour on-campus hackathon at Newton School of Technology, Pune. Collaborated in git branching workflows and rapid frontend prototyping.
             </p>
           </div>
 
-          <div class="pt-4 border-t border-borderHairline flex items-center justify-between text-xs font-mono text-slateMuted">
-            <span class="text-wisteriaGlow">#PolicyDebate</span>
-            <span>Multiple Titles</span>
+          <div class="pt-4 border-t border-borderHairline flex flex-wrap items-center justify-between gap-2.5 text-xs sm:text-sm font-mono text-slateMuted">
+            <span class="text-butterPeach font-medium">#JansetuPrototype</span>
+            <div class="flex flex-wrap items-center gap-2">
+              <a href="https://drive.google.com/file/d/1BD-4P6m7634Yq1WJ5EZMdcievQrQpAkL/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-mono text-butterPeach bg-butterPeach/10 hover:bg-butterPeach/20 border border-butterPeach/25 hover:border-butterPeach/50 transition-all flex items-center gap-1 group" title="Hacktoberfest Certificate">
+                <span>Certificate</span>
+                <i data-lucide="external-link" class="w-3 h-3 text-slateMuted group-hover:text-butterPeach"></i>
+              </a>
+              <a href="https://drive.google.com/file/d/16HBEMfB-3Q18TynfwOSws6biUrPJSS-_/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-mono text-butterPeach bg-butterPeach/10 hover:bg-butterPeach/20 border border-butterPeach/25 hover:border-butterPeach/50 transition-all flex items-center gap-1 group" title="JanSetu Project Deck">
+                <span>JanSetu Deck</span>
+                <i data-lucide="external-link" class="w-3 h-3 text-slateMuted group-hover:text-butterPeach"></i>
+              </a>
+            </div>
           </div>
         </div>
 
-        <!-- CARD D: AIESEC & Global Exchange Turkey (6 cols) -->
-        <div class="md:col-span-6 bg-cardSurface backdrop-blur-xl rounded-3xl p-7 border border-borderHairline space-y-3 flex flex-col justify-between">
-          <div class="space-y-3">
-            <div class="flex items-center justify-between">
-              <span class="px-3 py-1 rounded-full text-xs font-mono text-seafoamMint bg-seafoamMint/10 border border-seafoamMint/25 flex items-center gap-1.5">
-                <i data-lucide="globe" class="w-3.5 h-3.5"></i>
-                <span>AIESEC • Turkey IXP '26</span>
+        <!-- CARD 4: NTPC Debate Champion -->
+        <div class="bg-cardSurface backdrop-blur-xl rounded-3xl p-7 sm:p-8 border border-borderHairline space-y-5 flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-mono text-wisteriaGlow bg-wisteriaGlow/10 border border-wisteriaGlow/25 flex items-center gap-1.5">
+                <i data-lucide="trophy" class="w-4 h-4"></i>
+                <span>NTPC Champion</span>
               </span>
-              <span class="text-xs font-mono text-slateMuted">Global Impact</span>
+              <span class="text-xs sm:text-sm font-mono text-slateMuted">2024–2026</span>
             </div>
 
-            <h3 class="text-lg font-serif font-bold text-warmIvory">AIESEC Youth Leadership &amp; Exchange</h3>
-            <p class="text-xs text-slateMuted leading-relaxed">
-              Active member driving youth leadership spaces and team operations. Selected for an upcoming international youth exchange project (IXP) in Turkey, collaborating on cross-cultural youth empowerment.
+            <div class="space-y-1.5">
+              <h3 class="text-xl sm:text-2xl font-serif font-bold text-warmIvory">Debate Skills</h3>
+              <p class="text-xs sm:text-sm font-mono text-wisteriaGlow">National Leagues • NTPC</p>
+            </div>
+
+            <p class="text-sm sm:text-base text-slateMuted leading-relaxed font-sans">
+              Multiple-time debate tournament winner organized by NTPC. Specializing in rapid rebuttal under strict adjudicator rubrics, policy analysis, and persuasive structural delivery.
             </p>
           </div>
 
-          <div class="pt-4 border-t border-borderHairline flex items-center justify-between text-xs font-mono text-slateMuted">
+          <div class="pt-4 border-t border-borderHairline flex flex-wrap items-center justify-between gap-2.5 text-xs sm:text-sm font-mono text-slateMuted">
+            <span class="text-wisteriaGlow font-medium">#PolicyDebate</span>
+            <div class="flex flex-wrap items-center gap-2">
+              <a href="https://drive.google.com/file/d/1Qfr6mQ_uXQldEJjY0LzwjCauAaDiCS4F/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-mono text-wisteriaLilac bg-wisteriaGlow/10 hover:bg-wisteriaGlow/20 border border-wisteriaGlow/25 hover:border-wisteriaGlow/50 transition-all flex items-center gap-1 group" title="NTPC Debate Certificate 1">
+                <span>Certificate 1</span>
+                <i data-lucide="external-link" class="w-3 h-3 text-slateMuted group-hover:text-wisteriaLilac"></i>
+              </a>
+              <a href="https://drive.google.com/file/d/1Gjj_KlQYeI72NFx4q5eb8PSWXIlIzHsN/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-mono text-wisteriaLilac bg-wisteriaGlow/10 hover:bg-wisteriaGlow/20 border border-wisteriaGlow/25 hover:border-wisteriaGlow/50 transition-all flex items-center gap-1 group" title="NTPC Debate Certificate 2">
+                <span>Certificate 2</span>
+                <i data-lucide="external-link" class="w-3 h-3 text-slateMuted group-hover:text-wisteriaLilac"></i>
+              </a>
+              <a href="https://drive.google.com/file/d/1pgTUHWHHg9tRkI8OKHNctQh7Tdmgor1S/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-mono text-wisteriaLilac bg-wisteriaGlow/10 hover:bg-wisteriaGlow/20 border border-wisteriaGlow/25 hover:border-wisteriaGlow/50 transition-all flex items-center gap-1 group" title="NTPC Debate Certificate 3">
+                <span>Certificate 3</span>
+                <i data-lucide="external-link" class="w-3 h-3 text-slateMuted group-hover:text-wisteriaLilac"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 5: AIESEC & Global Exchange Turkey -->
+        <div class="bg-cardSurface backdrop-blur-xl rounded-3xl p-7 sm:p-8 border border-borderHairline space-y-5 flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-mono text-seafoamMint bg-seafoamMint/10 border border-seafoamMint/25 flex items-center gap-1.5">
+                <i data-lucide="globe" class="w-4 h-4"></i>
+                <span>Turkey IXP '26</span>
+              </span>
+              <span class="text-xs sm:text-sm font-mono text-slateMuted">Aug 2026 – Present</span>
+            </div>
+
+            <div class="space-y-1.5">
+              <h3 class="text-xl sm:text-2xl font-serif font-bold text-warmIvory">AIESEC Youth Leadership</h3>
+              <p class="text-xs sm:text-sm font-mono text-seafoamMint">Global Exchange Delegate</p>
+            </div>
+
+            <p class="text-sm sm:text-base text-slateMuted leading-relaxed font-sans">
+              Active AIESEC Pune member driving youth leadership spaces and team operations. Selected delegate for an upcoming international youth exchange program (IXP) in Turkey collaborating on cross-cultural youth empowerment.
+            </p>
+          </div>
+
+          <div class="pt-4 border-t border-borderHairline flex items-center justify-between text-xs sm:text-sm font-mono text-slateMuted">
             <span class="text-seafoamMint">#TurkeyExchange</span>
             <span>Selected Delegate</span>
           </div>
@@ -576,20 +1402,52 @@
 
     </section>
 
-    <!-- ==================== 7. FOOTER ==================== -->
-    <footer class="pt-10 border-t border-borderHairline flex flex-col sm:flex-row items-center justify-between text-xs font-mono text-slateMuted gap-4 text-center sm:text-left">
-      <div>
-        Designed &amp; Built by <span class="text-warmIvory font-medium font-serif italic text-sm">Shreya Sinha</span> • Newton School of Technology (Class of 2030)
+    <!-- ==================== SECTION 6: FOOTER & CONTACT ==================== -->
+    <footer id="contact" class="pt-16 border-t border-borderHairline space-y-10">
+      
+      <div class="flex flex-col md:flex-row items-center justify-between gap-8 bg-cardSurface backdrop-blur-xl rounded-3xl p-8 sm:p-10 border border-borderHairline shadow-xl">
+        <div class="space-y-3 text-center md:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs sm:text-sm font-mono text-seafoamMint bg-seafoamMint/10 border border-seafoamMint/30">
+            <span class="w-2 h-2 rounded-full bg-seafoamMint animate-pulse"></span>
+            <span>Available for Summer 2026 Internships</span>
+          </div>
+          <h3 class="text-2xl sm:text-3xl font-serif italic text-warmIvory">Let's build something deterministic together.</h3>
+          <p class="text-sm sm:text-base text-slateMuted max-w-xl leading-relaxed font-sans">
+            Whether for machine learning engineering, data pipeline validation, or browser-based AI tooling, feel free to reach out directly.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <button onclick="copyEmail(this)" class="px-5 py-2.5 rounded-full font-mono text-xs text-midnightTwilight bg-warmIvory hover:bg-white shadow-md hover:-translate-y-0.5 transition-all flex items-center gap-2">
+            <i data-lucide="mail" class="w-4 h-4 text-midnightTwilight"></i>
+            <span class="email-btn-label">Copy Email</span>
+          </button>
+          <a href="https://github.com/shreyasinha003" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-full font-mono text-xs text-warmIvory bg-white/5 hover:bg-white/10 border border-borderHairline hover:-translate-y-0.5 transition-all flex items-center gap-2">
+            <i data-lucide="github" class="w-4 h-4 text-seafoamMint"></i>
+            <span>GitHub</span>
+          </a>
+          <a href="https://www.linkedin.com/in/shreya-s007?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-full font-mono text-xs text-warmIvory bg-white/5 hover:bg-white/10 border border-borderHairline hover:-translate-y-0.5 transition-all flex items-center gap-2">
+            <i data-lucide="linkedin" class="w-4 h-4 text-celestialRose"></i>
+            <span>LinkedIn</span>
+          </a>
+        </div>
       </div>
-      <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="hover:text-wisteriaLilac transition-colors flex items-center gap-1.5 cursor-pointer">
-        <span>Back to Top</span>
-        <span>↑</span>
-      </button>
+
+      <div class="flex flex-col sm:flex-row items-center justify-between text-xs font-mono text-slateMuted gap-4 text-center sm:text-left pb-6">
+        <div>
+          Designed &amp; Built by <span class="text-warmIvory font-medium font-serif italic text-sm">Shreya Sinha</span> • Newton School of Technology (Class of 2030)
+        </div>
+        <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="hover:text-wisteriaLilac transition-colors flex items-center gap-1.5 cursor-pointer">
+          <span>Back to Top</span>
+          <span>↑</span>
+        </button>
+      </div>
+
     </footer>
 
   </main>
 
-  <!-- ==================== 8. FLOATING MAGNETIC SOCIAL DOCK (MACOS STYLE) ==================== -->
+  <!-- ==================== FLOATING MAGNETIC SOCIAL DOCK (MACOS STYLE) ==================== -->
   <nav class="fixed bottom-6 left-1/2 -translate-x-1/2 z-40 px-4 py-2 rounded-full bg-[#0A0E1C]/90 backdrop-blur-xl border border-white/10 shadow-2xl flex items-center gap-3" aria-label="Social Profiles and Reach-out Dock">
     
     <!-- GitHub Link -->
@@ -739,9 +1597,9 @@
       logic: {
         icon: '💻',
         badge: 'Realm: The Logic Garden',
-        title: 'Hacktober Hack Day 2026 & Algorithmic Foundations',
-        desc: 'Collaborative open-source sprint project built during Hacktober Hack Day 2026. Emphasizing clean frontend component architecture, branch management, collaborative pull request reviews, and procedural Python logic flow.',
-        chips: ['Python 3', 'Git Branching', 'Hacktober \'26', 'Algorithmic Logic'],
+        title: 'S&AI Open-Source Contributions & Algorithmic Foundations',
+        desc: 'Authored 10 verified pull requests across data validation, pipeline encapsulation, and model testing in S-AI-Projects/ML-CaPsule. Building deterministic workflows in Python 3, Scikit-Learn pipelines, synthetic fixtures with Pytest, and in-browser LLM inference tools.',
+        chips: ['Python 3', '10 Verified PRs', 'ML-CaPsule', 'Transformers.js'],
         beamGlow: 'rgba(167, 243, 208, 0.45)',
         glow1: '#A7F3D0',
         glow2: '#818CF8'
@@ -798,39 +1656,41 @@
       }, 150);
     }
 
-    // 4. Interactive Live Prime Generator (Exact JavaScript port of Shreya's Python code)
-    function isPrime(num) {
-      if (num === 1) return false;
-      const limit = Math.floor(Math.sqrt(num));
-      for (let i = 2; i <= limit; i++) {
-        if (num % i === 0) return false;
-      }
-      return true;
-    }
+    // 5. PR Filter Tabs
+    function filterPRs(category) {
+      const cards = document.querySelectorAll('.pr-card');
+      const allBtn = document.getElementById('filterBtnAll');
+      const valBtn = document.getElementById('filterBtnValidation');
+      const pipBtn = document.getElementById('filterBtnPipelines');
+      const tstBtn = document.getElementById('filterBtnTesting');
 
-    function runPrimeGenerator() {
-      const inputVal = parseInt(document.getElementById('primeInputN').value, 10) || 30;
-      const n = Math.min(Math.max(inputVal, 2), 200);
-      document.getElementById('primeInputN').value = n;
-
-      const t0 = performance.now();
-      const primes = [];
-      for (let num = 1; num <= n; num++) {
-        if (isPrime(num)) {
-          primes.push(num);
+      [allBtn, valBtn, pipBtn, tstBtn].forEach(b => {
+        if (b) {
+          b.className = 'px-3 py-1 rounded-full bg-white/5 text-slateMuted hover:text-warmIvory border border-white/5 transition-all';
         }
-      }
-      const t1 = performance.now();
-      const execTime = (t1 - t0).toFixed(2);
+      });
 
-      const resultEl = document.getElementById('primeResult');
-      resultEl.innerHTML = `Primes up to ${n}: <strong>${primes.join(' ')}</strong>`;
-      
-      triggerConfetti();
-      showToast(`Computed ${primes.length} primes in ${execTime}ms ✨`);
+      if (category === 'all' && allBtn) {
+        allBtn.className = 'px-3 py-1 rounded-full bg-seafoamMint/20 text-seafoamMint border border-seafoamMint/40 transition-all';
+      } else if (category === 'validation' && valBtn) {
+        valBtn.className = 'px-3 py-1 rounded-full bg-seafoamMint/20 text-seafoamMint border border-seafoamMint/40 transition-all';
+      } else if (category === 'pipelines' && pipBtn) {
+        pipBtn.className = 'px-3 py-1 rounded-full bg-seafoamMint/20 text-seafoamMint border border-seafoamMint/40 transition-all';
+      } else if (category === 'testing' && tstBtn) {
+        tstBtn.className = 'px-3 py-1 rounded-full bg-seafoamMint/20 text-seafoamMint border border-seafoamMint/40 transition-all';
+      }
+
+      cards.forEach(card => {
+        if (category === 'all' || card.getAttribute('data-category') === category) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+      lucide.createIcons();
     }
 
-    // 5. One-Click Copy Email with Label Feedback
+    // 6. One-Click Copy Email with Label Feedback
     function copyEmail(triggerEl) {
       const email = 'shreyasinha384@gmail.com';
       const label = triggerEl.querySelector('.email-btn-label');
@@ -853,7 +1713,7 @@
       }
     }
 
-    // 6. Whimsical Pastel Confetti Helper
+    // 7. Whimsical Pastel Confetti Helper
     function triggerConfetti(btn) {
       if (typeof confetti === 'function') {
         confetti({
@@ -865,7 +1725,7 @@
       }
     }
 
-    // 7. Toast Notification Utility
+    // 8. Toast Notification Utility
     function showToast(msg) {
       const toast = document.getElementById('toast');
       const toastMsg = document.getElementById('toastMessage');
